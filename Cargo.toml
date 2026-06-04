@@ -1,0 +1,13 @@
+[package]
+name = "log_analysis_rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+# egui GUI 框架及其运行外壳 eframe
+eframe = "0.34.3"
+# 用于绘制高性能数据表格
+egui_extras = { version = "0.34.3", features = ["all_loaders"] }
+# 处理时间和日期解析
+chrono = "0.4"
